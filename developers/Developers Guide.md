@@ -1,0 +1,1 @@
+ManyItems let you extends the plugin itself with traits (at least for now). To see how you can create custom traits, see [here](https://github.com/MangoPlex/ManyItems/wiki/Custom-Trait)
